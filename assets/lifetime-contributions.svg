@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="1080" height="420" viewBox="0 0 1080 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">GitHub lifetime contribution stats</title>
-  <desc id="desc">Contribution totals from 2020 through 2026-12-31 for harshitpaunikar1.</desc>
+  <desc id="desc">Contribution totals from 2020 through 2027-01-01 for harshitpaunikar1.</desc>
   <rect width="1080" height="420" rx="24" fill="#ffffff" />
   <rect x="1" y="1" width="1078" height="418" rx="23" stroke="#d0d7de" />
   <text x="40" y="54" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#24292f">GitHub Lifetime Contributions</text>
-  <text x="40" y="84" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#57606a">2020 to 2026-12-31 • 2,747 total contributions</text>
+  <text x="40" y="84" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#57606a">2020 to 2027-01-01 • 2,747 total contributions</text>
   
       <line x1="84" y1="118" x2="1014" y2="118" stroke="#d0d7de" stroke-width="1" />
       <text x="72" y="123" text-anchor="end" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#57606a">588</text>
@@ -24,32 +24,36 @@
     
   <line x1="84" y1="338" x2="1014" y2="338" stroke="#8c959f" stroke-width="1.5" />
   
-      <rect x="113.42857142857143" y="312.18367346938777" width="74" height="25.816326530612248" rx="10" fill="#2da44e" />
-      <text x="150.42857142857144" y="302.18367346938777" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">69</text>
-      <text x="150.42857142857144" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2020</text>
+      <rect x="109.57499999999999" y="312.18367346938777" width="65.10000000000001" height="25.816326530612248" rx="10" fill="#2da44e" />
+      <text x="142.125" y="302.18367346938777" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">69</text>
+      <text x="142.125" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2020</text>
     
-      <rect x="246.28571428571428" y="162.14965986394557" width="74" height="175.85034013605443" rx="10" fill="#2da44e" />
-      <text x="283.2857142857143" y="152.14965986394557" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">470</text>
-      <text x="283.2857142857143" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2021</text>
+      <rect x="225.825" y="162.14965986394557" width="65.10000000000001" height="175.85034013605443" rx="10" fill="#2da44e" />
+      <text x="258.375" y="152.14965986394557" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">470</text>
+      <text x="258.375" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2021</text>
     
-      <rect x="379.14285714285717" y="155.7891156462585" width="74" height="182.2108843537415" rx="10" fill="#2da44e" />
-      <text x="416.14285714285717" y="145.7891156462585" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">487</text>
-      <text x="416.14285714285717" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2022</text>
+      <rect x="342.075" y="155.7891156462585" width="65.10000000000001" height="182.2108843537415" rx="10" fill="#2da44e" />
+      <text x="374.625" y="145.7891156462585" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">487</text>
+      <text x="374.625" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2022</text>
     
-      <rect x="512" y="138.95238095238096" width="74" height="199.04761904761904" rx="10" fill="#2da44e" />
-      <text x="549" y="128.95238095238096" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">532</text>
-      <text x="549" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2023</text>
+      <rect x="458.325" y="138.95238095238096" width="65.10000000000001" height="199.04761904761904" rx="10" fill="#2da44e" />
+      <text x="490.875" y="128.95238095238096" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">532</text>
+      <text x="490.875" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2023</text>
     
-      <rect x="644.8571428571429" y="150.55102040816325" width="74" height="187.44897959183675" rx="10" fill="#2da44e" />
-      <text x="681.8571428571429" y="140.55102040816325" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">501</text>
-      <text x="681.8571428571429" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2024</text>
+      <rect x="574.575" y="150.55102040816325" width="65.10000000000001" height="187.44897959183675" rx="10" fill="#2da44e" />
+      <text x="607.125" y="140.55102040816325" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">501</text>
+      <text x="607.125" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2024</text>
     
-      <rect x="777.7142857142858" y="118" width="74" height="220" rx="10" fill="#2da44e" />
-      <text x="814.7142857142858" y="108" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">588</text>
-      <text x="814.7142857142858" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2025</text>
+      <rect x="690.825" y="118" width="65.10000000000001" height="220" rx="10" fill="#2da44e" />
+      <text x="723.375" y="108" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">588</text>
+      <text x="723.375" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2025</text>
     
-      <rect x="910.5714285714286" y="300.5850340136054" width="74" height="37.414965986394556" rx="10" fill="#2da44e" />
-      <text x="947.5714285714286" y="290.5850340136054" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">100</text>
-      <text x="947.5714285714286" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2026</text>
+      <rect x="807.075" y="300.5850340136054" width="65.10000000000001" height="37.414965986394556" rx="10" fill="#2da44e" />
+      <text x="839.625" y="290.5850340136054" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">100</text>
+      <text x="839.625" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2026</text>
+    
+      <rect x="923.325" y="338" width="65.10000000000001" height="0" rx="10" fill="#2da44e" />
+      <text x="955.875" y="328" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#24292f">0</text>
+      <text x="955.875" y="366" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#57606a">2027</text>
     
 </svg>
